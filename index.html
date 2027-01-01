@@ -4,54 +4,57 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Rolar · Tu gym, acomodado a tu jiu jitsu</title>
-<meta name="description" content="La app de gym para quien entrena jiu jitsu o MMA: qué entrenar hoy según cuándo ruedas, cómo llegas y lo que te duele. Gratis, para Android.">
-<meta name="theme-color" content="#4E46EA">
+<meta name="description" content="La app de gym para quien entrena jiu jitsu: qué entrenar hoy según cuándo ruedas, cómo llegas y lo que te duele. Gratis, para Android.">
+<meta name="theme-color" content="#9C3024">
 <link rel="canonical" href="https://gerardobr01.github.io/rolar/">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="es_MX">
 <meta property="og:title" content="Rolar · Tu gym no sabe que peleas. Rolar sí.">
-<meta property="og:description" content="La app de gym para jiu jitsu y MMA. Buscamos a las primeras personas que la prueben.">
+<meta property="og:description" content="La app de gym para jiu jitsu. Buscamos a las primeras personas que la prueben.">
 <meta property="og:image" content="https://gerardobr01.github.io/rolar/og.png">
 <meta property="og:url" content="https://gerardobr01.github.io/rolar/">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;900&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
 <style>
+@font-face{font-family:Archivo;src:url(letra/Archivo_900Black_Expanded.ttf);font-display:swap}
 *{box-sizing:border-box}
 html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
-body{margin:0;background:#F8F3EA;color:#16130E;font:400 18px/1.5 Inter,system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+body{margin:0;background:#FBF0DF;color:#2A1B20;font:400 18px/1.5 Inter,system-ui,sans-serif;-webkit-font-smoothing:antialiased}
 img{display:block;max-width:100%;height:auto}
 a{color:inherit}
-a:focus-visible,button:focus-visible{outline:3px solid #16130E;outline-offset:3px;border-radius:8px}
-.cartel a:focus-visible{outline-color:#FFF8EC}
+a:focus-visible,button:focus-visible{outline:3px solid #2A1B20;outline-offset:3px;border-radius:8px}
+.cartel a:focus-visible{outline-color:#FFF1D8}
 .ancho{max-width:1120px;margin:0 auto;padding-inline:24px}
-.cartel{color:#FFF8EC;background-color:var(--tono);position:relative;overflow:hidden}
-.cartel::before{content:"";position:absolute;inset:0 0 auto;height:150px;background:radial-gradient(circle,rgba(20,15,30,.38) 2.2px,transparent 2.6px) 0 0/10px 10px;-webkit-mask:linear-gradient(#000,transparent);mask:linear-gradient(#000,transparent);pointer-events:none}
+.cartel{color:#FFF1D8;background-color:var(--tono);position:relative;overflow:hidden}
+.cartel::after{content:"";position:absolute;inset:auto 0 0;height:12px;background:repeating-conic-gradient(#FBF0DF 0 25%,transparent 0 50%) 0 0/12px 12px;pointer-events:none}
 .cartel>*{position:relative}
-.gym{--tono:#4E46EA}.tapete{--tono:#7A2FE0}
-h1,h2,.dia h3{font-weight:900;text-transform:uppercase;letter-spacing:-.035em;line-height:1.02;margin:0;text-wrap:balance}
-h1{font-size:clamp(44px,6.6vw,88px)}
-h2{font-size:clamp(32px,4.4vw,56px)}
+.gym{--tono:#9C3024;--tinta:#94291B}.tapete{--tono:#0F5F5C;--tinta:#0C5A55}
+h1,h2,.dia h3,.marca,.apoyos strong{font-family:Archivo,Inter,system-ui,sans-serif;font-weight:400;text-transform:uppercase;letter-spacing:-.02em}
+h1,h2,.dia h3{line-height:1.04;margin:0;text-wrap:balance}
+h1{font-size:clamp(34px,4.9vw,66px)}
+h2{font-size:clamp(27px,3.5vw,46px)}
 p{margin:0}
 .barra{display:flex;align-items:center;justify-content:space-between;gap:16px;padding-block:20px}
-.marca{font-weight:900;font-size:22px;letter-spacing:-.03em;text-transform:uppercase;text-decoration:none}
+.marca{display:flex;align-items:center;gap:12px;font-size:21px;text-decoration:none}
+.marca svg{width:44px;height:44px;border-radius:11px;box-shadow:0 0 0 2px #FFF1D8}
 .barra nav{display:flex;gap:22px;font-size:16px;font-weight:600}
 .barra nav a{text-decoration:none;padding-block:10px}
-.boton{display:inline-block;background:#FFF8EC;color:#4E46EA;font-weight:700;font-size:18px;text-decoration:none;padding:16px 28px;border-radius:999px;border:0;cursor:pointer;font-family:inherit}
-.boton:hover{background:#fff}
+.boton{display:inline-block;background:#FFF1D8;color:#9C3024;font-weight:700;font-size:18px;text-decoration:none;padding:16px 28px;border-radius:999px;border:0;cursor:pointer;font-family:inherit}
+.boton:hover{background:#FFF9EC}
 .heroe{display:grid;grid-template-columns:1.15fr .85fr;gap:48px;align-items:end;padding-top:56px}
 .heroe-texto{padding-bottom:88px}
 .heroe p{font-size:clamp(18px,1.8vw,21px);max-width:33em;margin:24px 0 32px}
 .heroe small{display:block;margin-top:16px;font-size:16px}
-.tel{border:7px solid #140F1E;border-radius:38px;overflow:hidden;background:#140F1E;box-shadow:0 24px 50px rgba(20,15,30,.28)}
+.tel{border:7px solid #1F151B;border-radius:38px;overflow:hidden;background:#1F151B;box-shadow:0 24px 50px rgba(42, 27, 32, 0.11)}
 .heroe .tel{width:min(100%,340px);justify-self:end;border-bottom:0;border-radius:38px 38px 0 0;height:600px;box-shadow:none}
 section{padding-block:96px}
-.intro{max-width:36em;margin-top:18px;color:#5F594F}
+.intro{max-width:36em;margin-top:18px;color:#6B564E}
 .dias{display:grid;grid-template-columns:repeat(3,1fr);gap:40px 32px;margin-top:56px}
-.dia .cuando{font-weight:700;color:var(--tono);margin-bottom:6px}
-.dia h3{font-size:clamp(24px,2.3vw,30px)}
-.dia .que{margin:12px 0 24px;color:#5F594F}
+.dia .cuando{font-weight:700;color:var(--tinta);margin-bottom:6px}
+.dia h3{font-size:clamp(21px,2vw,26px)}
+.dia .que{margin:12px 0 24px;color:#6B564E}
 .dias{grid-template-rows:auto auto}
 .dia{display:grid;grid-template-rows:subgrid;grid-row:span 2;gap:0}
 .dia .tel{max-width:320px}
@@ -59,23 +62,23 @@ section{padding-block:96px}
 .pareja{display:flex;gap:20px}
 .pareja .tel{flex:1;border-radius:30px;border-width:6px}
 .pareja .tel:last-child{margin-top:56px;margin-bottom:-56px}
-dl{display:grid;grid-template-columns:repeat(3,1fr);margin:0;border-top:1px solid rgba(60,45,90,.14)}
-dl div{padding:28px 28px 28px 0;border-bottom:1px solid rgba(60,45,90,.14)}
+dl{display:grid;grid-template-columns:repeat(3,1fr);margin:0;border-top:1px solid rgba(42, 27, 32, 0.11)}
+dl div{padding:28px 28px 28px 0;border-bottom:1px solid rgba(42, 27, 32, 0.11)}
 dt{font-weight:700;font-size:20px;letter-spacing:-.01em}
-dd{margin:6px 0 0;color:#5F594F}
+dd{margin:6px 0 0;color:#6B564E}
 .mas{padding-top:0}
 .apoya .ancho{padding-block:96px}
 .apoya .intro{color:inherit}
-.apoyos{list-style:none;padding:0;margin:48px 0 0;border-top:1px solid rgba(255,248,236,.35)}
-.apoyos li{display:grid;grid-template-columns:200px 1fr auto;gap:12px 32px;align-items:center;padding-block:26px;border-bottom:1px solid rgba(255,248,236,.35)}
-.apoyos strong{font-weight:900;font-size:26px;letter-spacing:-.03em;text-transform:uppercase}
-.apoyos .boton{color:#7A2FE0;text-align:center;min-width:220px;font-size:17px}
+.apoyos{list-style:none;padding:0;margin:48px 0 0;border-top:1px solid #FFF1D859}
+.apoyos li{display:grid;grid-template-columns:200px 1fr auto;gap:12px 32px;align-items:center;padding-block:26px;border-bottom:1px solid #FFF1D859}
+.apoyos strong{font-size:22px}
+.apoyos .boton{color:#0F5F5C;text-align:center;min-width:220px;font-size:17px}
 .nombre{display:grid;grid-template-columns:1fr 1fr;gap:64px;align-items:center}
-.nombre img{border-radius:24px;width:100%}
-.nombre p{margin-top:20px;color:#5F594F;font-size:19px}
-footer{border-top:1px solid rgba(60,45,90,.14);padding-block:36px 56px;color:#5F594F;font-size:16px}
+.nombre img{border-radius:24px;width:100%;image-rendering:pixelated}
+.nombre p{margin-top:20px;color:#6B564E;font-size:19px}
+footer{border-top:1px solid rgba(42, 27, 32, 0.11);padding-block:36px 56px;color:#6B564E;font-size:16px}
 footer .ancho{display:grid;gap:14px}
-footer a{margin-right:20px}
+footer a{display:inline-block;margin-right:20px}
 @media (max-width:900px){
   .heroe{grid-template-columns:1fr;gap:0;padding-top:32px}
   .heroe-texto{padding-bottom:48px}
@@ -100,34 +103,69 @@ footer a{margin-right:20px}
 <body>
 <div class="cartel gym">
   <header class="ancho barra">
-    <a class="marca" href="./">Rolar</a>
+    <a class="marca" href="./"><svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024"><rect width="1024" height="1024" fill="#A33122"/><g transform="translate(512,535) rotate(-16) scale(0.71) translate(-512 -590)">
+ <rect x="-110" y="400" width="1244" height="104" rx="26" fill="#1B0F1C" stroke="#1B0F1C" stroke-width="56"/><rect x="-110" y="400" width="1244" height="104" rx="26" fill="#A9A3A6"/><rect x="-100" y="410" width="1224" height="26" rx="10" fill="#F4F1EA"/><rect x="-110" y="468" width="1244" height="36" rx="16" fill="#5E5560"/>
+ <polygon points="-16,252 44,252 70,278 70,626 44,652 -16,652 -42,626 -42,278" fill="#1B0F1C" stroke="#1B0F1C" stroke-width="56" stroke-linejoin="round"/><polygon points="-16,252 44,252 70,278 70,626 44,652 -16,652 -42,626 -42,278" fill="#0F6158" /><polygon points="27,252 44,252 70,278 70,626 44,652 27,652" fill="#0A3F3C" /><polygon points="-16,252 44,252 70,278 -42,278" fill="#3FA08F" /><polygon points="-24,320 -6,320 -6,460 -24,476" fill="#3FA08F" /><polygon points="980,252 1040,252 1066,278 1066,626 1040,652 980,652 954,626 954,278" fill="#1B0F1C" stroke="#1B0F1C" stroke-width="56" stroke-linejoin="round"/><polygon points="980,252 1040,252 1066,278 1066,626 1040,652 980,652 954,626 954,278" fill="#0F6158" /><polygon points="1023,252 1040,252 1066,278 1066,626 1040,652 1023,652" fill="#0A3F3C" /><polygon points="980,252 1040,252 1066,278 954,278" fill="#3FA08F" /><polygon points="972,320 990,320 990,460 972,476" fill="#3FA08F" /><polygon points="92,172 168,172 194,198 194,706 168,732 92,732 66,706 66,198" fill="#1B0F1C" stroke="#1B0F1C" stroke-width="56" stroke-linejoin="round"/><polygon points="92,172 168,172 194,198 194,706 168,732 92,732 66,706 66,198" fill="#F0B23C" /><polygon points="145,172 168,172 194,198 194,706 168,732 145,732" fill="#A9651C" /><polygon points="92,172 168,172 194,198 66,198" fill="#FFE49A" /><polygon points="86,267 107,267 107,463 86,486" fill="#FFE49A" /><polygon points="856,172 932,172 958,198 958,706 932,732 856,732 830,706 830,198" fill="#1B0F1C" stroke="#1B0F1C" stroke-width="56" stroke-linejoin="round"/><polygon points="856,172 932,172 958,198 958,706 932,732 856,732 830,706 830,198" fill="#F0B23C" /><polygon points="909,172 932,172 958,198 958,706 932,732 909,732" fill="#A9651C" /><polygon points="856,172 932,172 958,198 830,198" fill="#FFE49A" /><polygon points="850,267 871,267 871,463 850,486" fill="#FFE49A" />
+ <polygon points="352,900 690,900 748,1500 280,1500" fill="#1B0F1C" stroke="#1B0F1C" stroke-width="56" stroke-linejoin="round"/><polygon points="246,600 330,560 700,560 778,600 782,694 742,792 700,846 336,846 262,772 226,690" fill="#1B0F1C" stroke="#1B0F1C" stroke-width="56" stroke-linejoin="round"/><polygon points="214,640 262,566 352,556 470,580 590,566 646,600 650,658 604,706 486,726 398,770 300,790 232,744" fill="#1B0F1C" stroke="#1B0F1C" stroke-width="56" stroke-linejoin="round"/><polygon points="330,828 708,828 716,866 704,946 718,1012 326,1012 340,946 322,866" fill="#1B0F1C" stroke="#1B0F1C" stroke-width="56" stroke-linejoin="round"/>
+ <polygon points="279,306 364,301 390,348 393,449 386,502 390,586 366,632 284,632 261,586 265,502 255,449 258,352" fill="#1B0F1C" stroke="#1B0F1C" stroke-width="56" stroke-linejoin="round"/><polygon points="279,306 364,301 390,348 393,449 386,502 390,586 366,632 284,632 261,586 265,502 255,449 258,352" fill="#EBC08D" /><polygon points="279,306 364,301 377,332 356,371 284,378 258,352" fill="#FFF0D6" />
+ <polygon points="298,322 340,319 332,345 295,348" fill="#FFFFFF" />
+ <polygon points="356,371 377,332 390,348 393,449 386,502 353,476" fill="#B06A43" />
+ <polygon points="265,502 353,476 386,502 377,528 274,534" fill="#7E3E2C" />
+ <polygon points="350,531 377,528 390,586 366,632 324,632" fill="#B06A43" />
+ <polygon points="276,544 311,541 303,580 274,580" fill="#FFF0D6" /><polygon points="412,262 499,256 526,311 529,428 522,489 526,587 502,640 417,640 393,587 397,489 387,428 390,315" fill="#1B0F1C" stroke="#1B0F1C" stroke-width="56" stroke-linejoin="round"/><polygon points="412,262 499,256 526,311 529,428 522,489 526,587 502,640 417,640 393,587 397,489 387,428 390,315" fill="#EBC08D" /><polygon points="412,262 499,256 512,292 491,338 417,345 390,315" fill="#FFF0D6" />
+ <polygon points="431,281 474,277 466,307 428,311" fill="#FFFFFF" />
+ <polygon points="491,338 512,292 526,311 529,428 522,489 488,459" fill="#B06A43" />
+ <polygon points="397,489 488,459 522,489 512,519 406,527" fill="#7E3E2C" />
+ <polygon points="485,523 512,519 526,587 502,640 458,640" fill="#B06A43" />
+ <polygon points="409,538 444,534 436,580 406,580" fill="#FFF0D6" /><polygon points="547,276 630,271 656,323 659,434 652,491 656,584 633,634 552,634 529,584 533,491 523,434 526,326" fill="#1B0F1C" stroke="#1B0F1C" stroke-width="56" stroke-linejoin="round"/><polygon points="547,276 630,271 656,323 659,434 652,491 656,584 633,634 552,634 529,584 533,491 523,434 526,326" fill="#EBC08D" /><polygon points="547,276 630,271 643,305 622,348 552,355 526,326" fill="#FFF0D6" />
+ <polygon points="565,294 607,290 599,319 562,323" fill="#FFFFFF" />
+ <polygon points="622,348 643,305 656,323 659,434 652,491 620,462" fill="#B06A43" />
+ <polygon points="533,491 620,462 652,491 643,519 542,527" fill="#7E3E2C" />
+ <polygon points="617,523 643,519 656,584 633,634 591,634" fill="#B06A43" />
+ <polygon points="544,537 578,534 570,577 542,577" fill="#FFF0D6" /><polygon points="674,324 746,320 768,360 770,447 765,492 768,565 748,604 678,604 658,565 662,492 654,447 656,363" fill="#1B0F1C" stroke="#1B0F1C" stroke-width="56" stroke-linejoin="round"/><polygon points="674,324 746,320 768,360 770,447 765,492 768,565 748,604 678,604 658,565 662,492 654,447 656,363" fill="#EBC08D" /><polygon points="674,324 746,320 757,346 739,380 678,386 656,363" fill="#FFF0D6" />
+ <polygon points="690,338 725,335 719,358 687,360" fill="#FFFFFF" />
+ <polygon points="739,380 757,346 768,360 770,447 765,492 737,470" fill="#B06A43" />
+ <polygon points="662,492 737,470 765,492 757,514 669,520" fill="#7E3E2C" />
+ <polygon points="734,517 757,514 768,565 748,604 712,604" fill="#B06A43" />
+ <polygon points="672,528 701,526 694,559 669,559" fill="#FFF0D6" />
+ <polygon points="352,900 690,900 748,1500 280,1500" fill="#EBC08D" /><polygon points="560,1000 700,1000 748,1500 600,1500" fill="#B06A43" />
+ <polygon points="330,690 650,640 778,600 782,694 742,792 700,846 336,846 290,780" fill="#1B0F1C" stroke="#1B0F1C" stroke-width="22.400000000000002" stroke-linejoin="round"/>
+ <polygon points="400,760 604,706 660,640 772,612 776,690 738,788 700,846 336,846 300,790" fill="#EBC08D" /><polygon points="676,644 772,612 776,690 738,788 700,846 590,846 650,760" fill="#B06A43" /><polygon points="420,778 560,738 540,790 430,820" fill="#FFF0D6" />
+ <polygon points="214,640 262,566 352,556 470,580 590,566 646,600 650,658 604,706 486,726 398,770 300,790 232,744" fill="#1B0F1C" stroke="#1B0F1C" stroke-width="28" stroke-linejoin="round"/>
+ <polygon points="214,640 262,566 352,556 470,580 590,566 646,600 650,658 604,706 486,726 398,770 300,790 232,744" fill="#EBC08D" /><polygon points="214,640 262,566 352,556 470,580 590,566 620,584 480,622 350,612 262,650" fill="#FFF0D6" />
+ <polygon points="276,590 344,574 400,590 340,600 280,622" fill="#FFFFFF" />
+ <polygon points="232,744 300,790 398,770 486,726 604,706 650,658 640,640 500,680 400,700 300,740" fill="#B06A43" />
+ <polyline points="466,596 454,640 470,690" fill="none" stroke="#1B0F1C" stroke-width="11.76" stroke-linecap="round" stroke-linejoin="round"/>
+ <polygon points="566,590 618,586 634,612 622,640 572,648 552,620" fill="#FFF6E6" stroke="#1B0F1C" stroke-width="11.76" stroke-linejoin="round"/>
+ <polygon points="330,828 708,828 716,866 704,946 718,1012 326,1012 340,946 322,866" fill="#0A3F3C" /><polygon points="330,828 560,828 540,1012 326,1012 340,946 322,866" fill="#0F6158" />
+ <polyline points="322,882 520,914 712,874" fill="none" stroke="#1B0F1C" stroke-width="14" stroke-linecap="round" stroke-linejoin="round"/><polyline points="336,950 530,972 706,936" fill="none" stroke="#1B0F1C" stroke-width="14" stroke-linecap="round" stroke-linejoin="round"/><polyline points="420,832 610,868 714,850" fill="none" stroke="#1B0F1C" stroke-width="9.520000000000001" stroke-linecap="round" stroke-linejoin="round"/></g></svg>Rolar</a>
     <nav><a href="#como">Cómo funciona</a><a href="#apoya">Apoyar</a></nav>
   </header>
   <div class="ancho heroe">
     <div class="heroe-texto">
       <h1>Tu gym no sabe que peleas. Rolar sí.</h1>
-      <p>Una app de gym para quien entrena jiu jitsu o MMA. Te dice qué toca hoy según cuándo ruedas, cómo llegas y lo que te duele.</p>
+      <p>Una app de gym para quien entrena jiu jitsu. Te dice qué toca hoy según cuándo ruedas, cómo llegas y lo que te duele.</p>
       <a class="boton" href="#apoya">Quiero probarla</a>
       <small>Gratis, para Android. En pruebas antes de llegar a Google Play.</small>
     </div>
-    <div class="tel"><img src="img/gym.jpg" width="720" height="1466" alt="La pantalla Hoy: toca pecho, hombro y tríceps, porque mañana hay jiu jitsu" fetchpriority="high"></div>
+    <div class="tel"><img src="img/gym.jpg" width="720" height="1466" alt="La pantalla Hoy: cuerpo completo, suave, porque mañana hay jiu jitsu" fetchpriority="high"></div>
   </div>
 </div>
 <main>
   <section id="como" class="ancho">
     <h2>La misma semana, tres respuestas</h2>
-    <p class="intro">Las apps de gym cuentan series y no saben que mañana ruedas. Rolar acomoda el gym alrededor del tapete, y te dice por qué.</p>
+    <p class="intro">Tu app de series no sabe que mañana ruedas. Rolar acomoda el gym alrededor del tapete, y te dice por qué.</p>
     <div class="dias">
       <article class="dia gym">
-        <div><p class="cuando">Lunes</p><h3>Mañana ruedas</h3><p class="que">Hoy va pecho. La pierna y el agarre esperan, para que llegues al tapete con piernas y con manos.</p></div>
-        <div class="tel"><img src="img/gym.jpg" width="720" height="1466" alt="Hoy: pecho, hombro y tríceps, porque mañana hay jiu jitsu" loading="lazy"></div>
+        <div><p class="cuando">Lunes</p><h3>Mañana ruedas</h3><p class="que">Hoy va un poco de todo, suave y sin llegar al fallo, para que llegues entero al tapete.</p></div>
+        <div class="tel"><img src="img/gym.jpg" width="720" height="1466" alt="Hoy: cuerpo completo, suave, porque mañana hay jiu jitsu" loading="lazy"></div>
       </article>
       <article class="dia gym">
-        <div><p class="cuando">El mismo lunes</p><h3>Te duele el hombro</h3><p class="que">Lo tocas en «Me duele» y el día cambia a espalda, sin nada que cargue el hombro.</p></div>
-        <div class="tel"><img src="img/me-duele.jpg" width="720" height="1466" alt="Con el hombro marcado, hoy toca espalda y bíceps" loading="lazy"></div>
+        <div><p class="cuando">El mismo lunes</p><h3>Te duele el hombro</h3><p class="que">Lo tocas en «Me duele» y lo que carga el hombro sale del día. Lo demás sigue.</p></div>
+        <div class="tel"><img src="img/me-duele.jpg" width="720" height="1466" alt="Con el hombro marcado, el día queda sin ejercicios que lo carguen" loading="lazy"></div>
       </article>
       <article class="dia tapete">
-        <div><p class="cuando">Martes</p><h3>Hay jiu jitsu</h3><p class="que">No hay gym que te robe la clase. Te recuerda en qué ibas a trabajar y anotas cómo te fue.</p></div>
+        <div><p class="cuando">Martes</p><h3>Hay jiu jitsu</h3><p class="que">Hoy manda la clase. Te recuerda en qué ibas a trabajar y anotas cómo te fue.</p></div>
         <div class="tel"><img src="img/hoy.jpg" width="720" height="1466" alt="Hoy: jiu jitsu, con tu intención para la clase" loading="lazy"></div>
       </article>
     </div>
@@ -136,7 +174,7 @@ footer a{margin-right:20px}
   <section class="ancho hoja">
     <div>
       <h2>Guarda el teléfono y entrena</h2>
-      <p class="intro">El día entero cabe en una hoja: cada ejercicio con su peso. Al terminar, si salió como estaba, un toque lo guarda. Si cambió algo, corriges solo eso o lo cuentas con la voz.</p>
+      <p class="intro">El día entero cabe en una hoja: cada ejercicio con su peso. Al terminar, si salió como estaba, un toque lo guarda. Si cambió algo, corriges solo eso o lo cuentas con la voz (en beta).</p>
     </div>
     <div class="pareja">
       <div class="tel"><img src="img/hoja.jpg" width="720" height="1466" alt="La hoja del día, con el peso de cada ejercicio" loading="lazy"></div>
@@ -145,7 +183,7 @@ footer a{margin-right:20px}
   </section>
 
   <section class="ancho mas">
-    <dl><div><dt>Sin señal</dt><dd>En el gym del sótano también. Lo que anotas sube cuando vuelve la señal.</dd></div><div><dt>Tu rutina o la de tu coach</dt><dd>Ármala, pégala como te la mandaron o toma un programa del libro. Más de 150 ejercicios con cómo se hacen.</dd></div><div><dt>Tu torneo</dt><dd>El volumen baja poco a poco las últimas semanas, para que llegues entero.</dd></div><div><dt>Tu sueño y tu pulso</dt><dd>Si activas Health Connect, un mal sueño afloja el día. Esos datos no salen de tu teléfono.</dd></div><div><dt>Rachas de semanas</dt><dd>Descansar no las rompe.</dd></div><div><dt>Sin anuncios</dt><dd>Tus datos no se venden. Borras tu cuenta y se va todo.</dd></div></dl>
+    <dl><div><dt>Sin señal</dt><dd>En el gym del sótano también. Lo que anotas sube cuando vuelve la señal.</dd></div><div><dt>Tu rutina o la de tu coach</dt><dd>Ármala, pégala como te la mandaron o toma un programa del libro. Más de 150 ejercicios con cómo se hacen.</dd></div><div><dt>Tu torneo</dt><dd>En las dos semanas antes de competir baja el volumen, para que llegues entero.</dd></div><div><dt>Tu sueño y tu pulso</dt><dd>Si activas Health Connect, un mal sueño afloja el día. Esos datos no salen de tu teléfono.</dd></div><div><dt>Rachas de semanas</dt><dd>Descansar no las rompe.</dd></div><div><dt>Sin anuncios</dt><dd>Tus datos no se venden. Puedes borrar tu cuenta desde la app.</dd></div></dl>
   </section>
 
   <div class="cartel tapete apoya" id="apoya">
@@ -170,9 +208,9 @@ footer a{margin-right:20px}
 </main>
 <footer>
   <div class="ancho">
-    <span><a href="legal/">Privacidad</a><a href="https://github.com/GERARDOBR01/rolar-app">Código</a><a href="mailto:palestra.dev@gmail.com">Contacto</a></span>
+    <span><a href="legal/">Privacidad</a><a href="legal/terminos.html">Términos</a><a href="https://github.com/GERARDOBR01/rolar-app">Código</a><a href="mailto:palestra.dev@gmail.com">Contacto</a></span>
     <span>Rolar no diagnostica: si algo duele fuerte o dura más de una semana, que lo vea un profesional.</span>
-    <span lang="en">Rolar is a strength app for BJJ and MMA that plans your lifting around your mat days. Spanish only for now. <a href="https://github.com/GERARDOBR01/rolar-app#in-english">Read more in English</a></span>
+    <span lang="en">Rolar is a strength app for BJJ that plans your lifting around your mat days. Spanish only for now. <a href="https://github.com/GERARDOBR01/rolar-app#in-english">Read more in English</a></span>
     <span>© 2026 Gerardo Barrera</span>
   </div>
 </footer>
