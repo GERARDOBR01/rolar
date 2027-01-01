@@ -2,105 +2,27 @@
 <html lang="es">
 <head>
 <meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; script-src 'self'; img-src 'self'; font-src 'self'; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="no-referrer">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Rolar · Tu gym, acomodado a tu jiu jitsu</title>
-<meta name="description" content="La app de gym para quien entrena jiu jitsu: qué entrenar hoy según cuándo ruedas, cómo llegas y lo que te duele. Gratis, para Android.">
+<title>Rolar · Tu gym no sabe que peleas</title>
+<meta name="description" content="La app de gym para quien entrena jiu jitsu. Acomoda tu entreno a los días que ruedas. Para Android, en pruebas.">
 <meta name="theme-color" content="#9C3024">
 <link rel="canonical" href="https://gerardobr01.github.io/rolar/">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="es_MX">
-<meta property="og:title" content="Rolar · Tu gym no sabe que peleas. Rolar sí.">
-<meta property="og:description" content="La app de gym para jiu jitsu. Buscamos a las primeras personas que la prueben.">
+<meta property="og:title" content="Rolar · Tu gym no sabe que peleas">
+<meta property="og:description" content="La app de gym para quien entrena jiu jitsu. Acomoda tu entreno a los días que ruedas. Para Android, en pruebas.">
 <meta property="og:image" content="https://gerardobr01.github.io/rolar/og.png">
+<meta property="og:image:alt" content="Tu gym no sabe que peleas. Rolar sí.">
 <meta property="og:url" content="https://gerardobr01.github.io/rolar/">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
-<style>
-@font-face{font-family:Archivo;src:url(letra/Archivo_900Black_Expanded.ttf);font-display:swap}
-*{box-sizing:border-box}
-html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
-body{margin:0;background:#FBF0DF;color:#2A1B20;font:400 18px/1.5 Inter,system-ui,sans-serif;-webkit-font-smoothing:antialiased}
-img{display:block;max-width:100%;height:auto}
-a{color:inherit}
-a:focus-visible,button:focus-visible{outline:3px solid #2A1B20;outline-offset:3px;border-radius:8px}
-.cartel a:focus-visible{outline-color:#FFF1D8}
-.ancho{max-width:1120px;margin:0 auto;padding-inline:24px}
-.cartel{color:#FFF1D8;background-color:var(--tono);position:relative;overflow:hidden}
-.cartel::after{content:"";position:absolute;inset:auto 0 0;height:12px;background:repeating-conic-gradient(#FBF0DF 0 25%,transparent 0 50%) 0 0/12px 12px;pointer-events:none}
-.cartel>*{position:relative}
-.gym{--tono:#9C3024;--tinta:#94291B}.tapete{--tono:#0F5F5C;--tinta:#0C5A55}
-h1,h2,.dia h3,.marca,.apoyos strong{font-family:Archivo,Inter,system-ui,sans-serif;font-weight:400;text-transform:uppercase;letter-spacing:-.02em}
-h1,h2,.dia h3{line-height:1.04;margin:0;text-wrap:balance}
-h1{font-size:clamp(34px,4.9vw,66px)}
-h2{font-size:clamp(27px,3.5vw,46px)}
-p{margin:0}
-.barra{display:flex;align-items:center;justify-content:space-between;gap:16px;padding-block:20px}
-.marca{display:flex;align-items:center;gap:12px;font-size:21px;text-decoration:none}
-.marca svg{width:44px;height:44px;border-radius:11px;box-shadow:0 0 0 2px #FFF1D8}
-.barra nav{display:flex;gap:22px;font-size:16px;font-weight:600}
-.barra nav a{text-decoration:none;padding-block:10px}
-.boton{display:inline-block;background:#FFF1D8;color:#9C3024;font-weight:700;font-size:18px;text-decoration:none;padding:16px 28px;border-radius:999px;border:0;cursor:pointer;font-family:inherit}
-.boton:hover{background:#FFF9EC}
-.heroe{display:grid;grid-template-columns:1.15fr .85fr;gap:48px;align-items:end;padding-top:56px}
-.heroe-texto{padding-bottom:88px}
-.heroe p{font-size:clamp(18px,1.8vw,21px);max-width:33em;margin:24px 0 32px}
-.heroe small{display:block;margin-top:16px;font-size:16px}
-.tel{border:7px solid #1F151B;border-radius:38px;overflow:hidden;background:#1F151B;box-shadow:0 24px 50px rgba(42, 27, 32, 0.11)}
-.heroe .tel{width:min(100%,340px);justify-self:end;border-bottom:0;border-radius:38px 38px 0 0;height:600px;box-shadow:none}
-section{padding-block:96px}
-.intro{max-width:36em;margin-top:18px;color:#6B564E}
-.dias{display:grid;grid-template-columns:repeat(3,1fr);gap:40px 32px;margin-top:56px}
-.dia .cuando{font-weight:700;color:var(--tinta);margin-bottom:6px}
-.dia h3{font-size:clamp(21px,2vw,26px)}
-.dia .que{margin:12px 0 24px;color:#6B564E}
-.dias{grid-template-rows:auto auto}
-.dia{display:grid;grid-template-rows:subgrid;grid-row:span 2;gap:0}
-.dia .tel{max-width:320px}
-.hoja{display:grid;grid-template-columns:1fr 1fr;gap:64px;align-items:center}
-.pareja{display:flex;gap:20px}
-.pareja .tel{flex:1;border-radius:30px;border-width:6px}
-.pareja .tel:last-child{margin-top:56px;margin-bottom:-56px}
-dl{display:grid;grid-template-columns:repeat(3,1fr);margin:0;border-top:1px solid rgba(42, 27, 32, 0.11)}
-dl div{padding:28px 28px 28px 0;border-bottom:1px solid rgba(42, 27, 32, 0.11)}
-dt{font-weight:700;font-size:20px;letter-spacing:-.01em}
-dd{margin:6px 0 0;color:#6B564E}
-.mas{padding-top:0}
-.apoya .ancho{padding-block:96px}
-.apoya .intro{color:inherit}
-.apoyos{list-style:none;padding:0;margin:48px 0 0;border-top:1px solid #FFF1D859}
-.apoyos li{display:grid;grid-template-columns:200px 1fr auto;gap:12px 32px;align-items:center;padding-block:26px;border-bottom:1px solid #FFF1D859}
-.apoyos strong{font-size:22px}
-.apoyos .boton{color:#0F5F5C;text-align:center;min-width:220px;font-size:17px}
-.nombre{display:grid;grid-template-columns:1fr 1fr;gap:64px;align-items:center}
-.nombre img{border-radius:24px;width:100%;image-rendering:pixelated}
-.nombre p{margin-top:20px;color:#6B564E;font-size:19px}
-footer{border-top:1px solid rgba(42, 27, 32, 0.11);padding-block:36px 56px;color:#6B564E;font-size:16px}
-footer .ancho{display:grid;gap:14px}
-footer a{display:inline-block;margin-right:20px}
-@media (max-width:900px){
-  .heroe{grid-template-columns:1fr;gap:0;padding-top:32px}
-  .heroe-texto{padding-bottom:48px}
-  .heroe .tel{justify-self:center;height:430px}
-  .dias,.hoja,.nombre{grid-template-columns:1fr}
-  .dias{grid-template-rows:none;gap:64px}
-  .dia{grid-template-rows:auto;grid-row:auto}
-  .dia .tel{margin-inline:auto}
-  dl{grid-template-columns:1fr 1fr}
-  .apoyos li{grid-template-columns:1fr}
-  .apoyos .boton{justify-self:start;margin-top:8px}
-  section{padding-block:72px}
-}
-@media (max-width:560px){
-  .barra nav a:first-child{display:none}
-  dl{grid-template-columns:1fr}
-  .pareja{gap:12px}
-}
-@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
-</style>
+<link rel="preload" href="letra/archivo-900.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="pagina.css">
 </head>
 <body>
+<a class="saltar" href="#contenido">Ir al contenido</a>
 <div class="cartel gym">
   <header class="ancho barra">
     <a class="marca" href="./"><svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024"><rect width="1024" height="1024" fill="#A33122"/><g transform="translate(512,535) rotate(-16) scale(0.71) translate(-512 -590)">
@@ -139,93 +61,91 @@ footer a{display:inline-block;margin-right:20px}
  <polygon points="566,590 618,586 634,612 622,640 572,648 552,620" fill="#FFF6E6" stroke="#1B0F1C" stroke-width="11.76" stroke-linejoin="round"/>
  <polygon points="330,828 708,828 716,866 704,946 718,1012 326,1012 340,946 322,866" fill="#0A3F3C" /><polygon points="330,828 560,828 540,1012 326,1012 340,946 322,866" fill="#0F6158" />
  <polyline points="322,882 520,914 712,874" fill="none" stroke="#1B0F1C" stroke-width="14" stroke-linecap="round" stroke-linejoin="round"/><polyline points="336,950 530,972 706,936" fill="none" stroke="#1B0F1C" stroke-width="14" stroke-linecap="round" stroke-linejoin="round"/><polyline points="420,832 610,868 714,850" fill="none" stroke="#1B0F1C" stroke-width="9.520000000000001" stroke-linecap="round" stroke-linejoin="round"/></g></svg>Rolar</a>
-    <nav><a href="#como">Cómo funciona</a><a href="#apoya">Apoyar</a></nav>
+    <nav aria-label="Secciones"><a class="extra" href="#como">Cómo funciona</a><a class="extra" href="#preguntas">Preguntas</a><a href="#enterate">Cuándo sale</a></nav>
   </header>
   <div class="ancho heroe">
-    <div class="heroe-texto">
+    <div>
       <h1>Tu gym no sabe que peleas. Rolar sí.</h1>
-      <p>Una app de gym para quien entrena jiu jitsu. Te dice qué toca hoy según cuándo ruedas, cómo llegas y lo que te duele.</p>
-      <a class="boton" href="#apoya">Quiero probarla</a>
-      <small>Gratis, para Android. En pruebas antes de llegar a Google Play.</small>
+      <p>La app de gym para quien también entrena jiu jitsu. Cada día te dice qué toca y por qué, según cuándo ruedas, cómo llegas y lo que te duele.</p>
+      <a class="boton" href="#enterate">Quiero probarla</a>
+      <small>Para Android. En pruebas, llegará a Google Play. Para mayores de 18.</small>
     </div>
-    <div class="tel"><img src="img/gym.jpg" width="720" height="1466" alt="La pantalla Hoy: cuerpo completo, suave, porque mañana hay jiu jitsu" fetchpriority="high"></div>
+    <div class="escena" role="img" aria-label="El Atleta de Rolar levantando en el gym, en pixeles">
+        <picture><source srcset="img/hierro-noche.webp" media="(prefers-color-scheme: dark)"><img src="img/hierro-dia.webp" width="1380" height="1416" alt=""></picture>
+        <span class="atleta gym"></span>
+      </div>
   </div>
 </div>
-<main>
-  <section id="como" class="ancho">
-    <h2>La misma semana, tres respuestas</h2>
-    <p class="intro">Tu app de series no sabe que mañana ruedas. Rolar acomoda el gym alrededor del tapete, y te dice por qué.</p>
-    <div class="dias">
-      <article class="dia gym">
-        <div><p class="cuando">Lunes</p><h3>Mañana ruedas</h3><p class="que">Hoy va un poco de todo, suave y sin llegar al fallo, para que llegues entero al tapete.</p></div>
-        <div class="tel"><img src="img/gym.jpg" width="720" height="1466" alt="Hoy: cuerpo completo, suave, porque mañana hay jiu jitsu" loading="lazy"></div>
-      </article>
-      <article class="dia gym">
-        <div><p class="cuando">El mismo lunes</p><h3>Te duele el hombro</h3><p class="que">Lo tocas en «Me duele» y lo que carga el hombro sale del día. Lo demás sigue.</p></div>
-        <div class="tel"><img src="img/me-duele.jpg" width="720" height="1466" alt="Con el hombro marcado, el día queda sin ejercicios que lo carguen" loading="lazy"></div>
-      </article>
-      <article class="dia tapete">
-        <div><p class="cuando">Martes</p><h3>Hay jiu jitsu</h3><p class="que">Hoy manda la clase. Te recuerda en qué ibas a trabajar y anotas cómo te fue.</p></div>
-        <div class="tel"><img src="img/hoy.jpg" width="720" height="1466" alt="Hoy: jiu jitsu, con tu intención para la clase" loading="lazy"></div>
-      </article>
-    </div>
-  </section>
-
-  <section class="ancho hoja">
+<main id="contenido">
+  <section class="ancho dos">
     <div>
-      <h2>Guarda el teléfono y entrena</h2>
-      <p class="intro">El día entero cabe en una hoja: cada ejercicio con su peso. Al terminar, si salió como estaba, un toque lo guarda. Si cambió algo, corriges solo eso o lo cuentas con la voz (en beta).</p>
+      <h2>Para quien levanta y además rueda</h2>
+      <p class="intro">Si vas al gym y también al tapete, sabes lo que es llegar a rolar con las piernas fundidas. Rolar acomoda el gym alrededor de tu jiu jitsu.</p>
     </div>
-    <div class="pareja">
-      <div class="tel"><img src="img/hoja.jpg" width="720" height="1466" alt="La hoja del día, con el peso de cada ejercicio" loading="lazy"></div>
-      <div class="tel"><img src="img/hecho.jpg" width="720" height="1466" alt="Hecho: tu entreno número diez" loading="lazy"></div>
+    <div class="nombre">
+      <h3>Por qué Rolar</h3>
+      <p>Así se le dice en el tapete al sparring: probar lo que entrenaste contra alguien que no se deja. El gym está para llegar bien ahí.</p>
     </div>
   </section>
 
-  <section class="ancho mas">
-    <dl><div><dt>Sin señal</dt><dd>En el gym del sótano también. Lo que anotas sube cuando vuelve la señal.</dd></div><div><dt>Tu rutina o la de tu coach</dt><dd>Ármala, pégala como te la mandaron o toma un programa del libro. Más de 150 ejercicios con cómo se hacen.</dd></div><div><dt>Tu torneo</dt><dd>En las dos semanas antes de competir baja el volumen, para que llegues entero.</dd></div><div><dt>Tu sueño y tu pulso</dt><dd>Si activas Health Connect, un mal sueño afloja el día. Esos datos no salen de tu teléfono.</dd></div><div><dt>Rachas de semanas</dt><dd>Descansar no las rompe.</dd></div><div><dt>Sin anuncios</dt><dd>Tus datos no se venden. Puedes borrar tu cuenta desde la app.</dd></div></dl>
+  <section id="como" class="ancho">
+    <h2>Lo que la hace distinta</h2>
+    <ul class="tres">
+      <li class="gym"><h3>Mañana ruedas</h3><p>La pierna y la espalda van con menos series y sin llegar al fallo.</p><div class="tel"><img src="img/hoy-gym.webp" width="540" height="960" alt="Hoy, un día de gym: cuerpo completo, suave, porque mañana hay jiu jitsu" loading="lazy" decoding="async"></div></li>
+      <li class="gym"><h3>Te duele algo</h3><p>Lo marcas y se quitan los ejercicios que cargan esa zona.</p><div class="tel"><img src="img/me-duele.webp" width="540" height="960" alt="Me duele: la zona marcada y el día sin los ejercicios que la cargan" loading="lazy" decoding="async"></div></li>
+      <li class="tapete"><h3>Hoy hay clase</h3><p>Te pone enfrente en qué ibas a trabajar, y anotas cómo te fue.</p><div class="tel"><img src="img/hoy-jiu-jitsu.webp" width="540" height="960" alt="Hoy, un día de jiu jitsu, con lo que ibas a trabajar" loading="lazy" decoding="async"></div></li>
+    </ul>
   </section>
 
-  <div class="cartel tapete apoya" id="apoya">
-    <div class="ancho">
-      <h2>Ayuda a que salga</h2>
-      <p class="intro">Rolar la hace una sola persona, que también rueda. La app ya funciona; esto es lo que falta para que la use cualquiera.</p>
-      <ul class="apoyos">
-        <li><strong>Pruébala</strong><span>Google pide 12 personas con Android usándola 14 días antes de dejarla publicar. Si tienes 18 o más, entrenas y usas Android, una puedes ser tú.</span><a class="boton" href="mailto:palestra.dev@gmail.com?subject=Quiero%20probar%20Rolar&amp;body=Mi%20correo%20de%20Google%20Play%3A%20%0AEntreno%3A%20jiu%20jitsu%20%2F%20MMA%20%2F%20los%20dos%0AD%C3%ADas%20de%20gym%20y%20de%20tapete%20por%20semana%3A%20%0AMi%20tel%C3%A9fono%3A%20%0A">Quiero probarla</a></li>
-        <li><strong>Revísala</strong><span>Falta que un fisioterapeuta lea la parte de dolores, un entrenador la de cargas y un profe el mapa de jiu jitsu.</span><a class="boton" href="mailto:palestra.dev@gmail.com?subject=Puedo%20revisar%20algo%20de%20Rolar&amp;body=Soy%3A%20fisioterapeuta%20%2F%20entrenador%20%2F%20profe%20de%20jiu%20jitsu%20%2F%20otra%20cosa%0A">Puedo revisar algo</a></li>
-        <li><strong>Pásala</strong><span>Mándale esta página a alguien de tu academia que también levante.</span><button class="boton" type="button" id="compartir">Compartir</button></li>
-      </ul>
+  <section>
+    <h2 class="ancho">Del calentamiento al cierre</h2>
+    <ul class="tira" tabindex="0" aria-label="Más pantallas de Rolar; se desliza a los lados">
+      <li><div class="tel"><img src="img/la-hoja.webp" width="540" height="960" alt="La hoja del día, con cada ejercicio y su peso" loading="lazy" decoding="async"></div><p>El entreno completo de un vistazo.</p></li>
+      <li><div class="tel"><img src="img/entreno.webp" width="540" height="960" alt="Entreno iniciado, en oscuro" loading="lazy" decoding="async"></div><p>Inicias tu entreno y la pantalla baja la luz.</p></li>
+      <li><div class="tel"><img src="img/mapa.webp" width="540" height="960" alt="El mapa de posiciones de jiu jitsu" loading="lazy" decoding="async"></div><p>Las posiciones y cómo se conectan.</p></li>
+      <li><div class="tel"><img src="img/tu-cuerpo.webp" width="540" height="960" alt="Diario, Tu cuerpo" loading="lazy" decoding="async"></div><p>Cómo está cada zona, en palabras.</p></li>
+      <li><div class="tel"><img src="img/cierre.webp" width="540" height="960" alt="La pantalla de cierre del entreno" loading="lazy" decoding="async"></div><p>Guardado. A descansar.</p></li>
+    </ul>
+    <div class="ancho"><dl><div><dt>Tu rutina o la de tu coach</dt><dd>Ármala, pégala como te la mandaron o toma un programa del libro, con más de 150 ejercicios.</dd></div><div><dt>Sin señal</dt><dd>Lo que anotas sube cuando vuelve.</dd></div><div><dt>Voz, en beta</dt><dd>Cuenta tu sesión y revisa lo que entendió antes de guardar.</dd></div><div><dt>Health Connect, si quieres</dt><dd>Tu sueño y tu pulso en reposo ayudan a saber cómo llegas. No salen del teléfono.</dd></div><div><dt>Sin anuncios</dt><dd>Tus datos no se venden.</dd></div></dl></div>
+  </section>
+
+  <section id="preguntas" class="ancho preguntas">
+    <h2>Preguntas</h2>
+    <details><summary>¿Ya la puedo descargar?</summary><p>Todavía no. Está en pruebas y va a salir en Google Play.</p></details>
+    <details><summary>¿Cuánto cuesta?</summary><p>Es gratis y no tiene anuncios.</p></details>
+    <details><summary>¿Hay para iPhone?</summary><p>No. Por ahora solo Android.</p></details>
+    <details><summary>¿Necesito internet?</summary><p>Para crear tu cuenta, sí. Después puedes anotar sin señal.</p></details>
+    <details><summary>¿Me dice qué tengo si algo me duele?</summary><p>No. Rolar no diagnostica. Si duele fuerte o dura más de una semana, que lo vea un profesional.</p></details>
+    <details><summary>¿Quién la puede usar?</summary><p>Personas de 18 años o más.</p></details>
+    <details><summary>¿En qué idioma está?</summary><p>En español.</p></details>
+    <details><summary>¿Qué pasa con mis datos?</summary><p>Está en la <a href="legal/">política de privacidad</a>. Puedes borrar tu cuenta desde la app.</p></details>
+    <details><summary>¿Quién la hace?</summary><p>Una sola persona, que también rueda.</p></details>
+  </section>
+
+  <div class="cartel tapete" id="enterate">
+    <div class="ancho salida">
+      <div>
+        <h2>Cuándo sale</h2>
+        <p>No hay lista de correos ni formulario. Vuelve a esta página: cuando salga, aquí va a estar el botón de Google Play.</p>
+        <h3>¿Quieres probarla antes?</h3>
+        <p>Escribe a palestra.dev@gmail.com. Usamos tu correo solo para la prueba.</p>
+        <div class="botones"><a class="boton" href="mailto:palestra.dev@gmail.com?subject=Quiero%20probar%20Rolar">Quiero probarla</a><button class="boton borde" type="button" id="compartir" hidden>Compartir</button></div>
+      </div>
+      <div class="escena" role="img" aria-label="El Atleta de Rolar en kimono, en el tatami">
+        <picture><source srcset="img/tatami-noche.webp" media="(prefers-color-scheme: dark)"><img src="img/tatami-dia.webp" width="1380" height="1416" alt=""></picture>
+        <span class="atleta tapete"></span>
+      </div>
     </div>
   </div>
-
-  <section class="ancho nombre">
-    <img src="img/tatami.webp" alt="El tatami de una academia, dibujado para la app" loading="lazy">
-    <div>
-      <h2>Por qué Rolar</h2>
-      <p>Así se le dice en el tapete al sparring: probar lo que entrenaste contra alguien que no se deja. Todo lo demás, el gym incluido, está para llegar bien ahí.</p>
-    </div>
-  </section>
 </main>
 <footer>
   <div class="ancho">
-    <span><a href="legal/">Privacidad</a><a href="legal/terminos.html">Términos</a><a href="https://github.com/GERARDOBR01/rolar-app">Código</a><a href="mailto:palestra.dev@gmail.com">Contacto</a></span>
+    <span><a href="legal/">Privacidad</a><a href="https://github.com/GERARDOBR01/rolar-app">Código</a><a href="mailto:palestra.dev@gmail.com">Contacto</a></span>
     <span>Rolar no diagnostica: si algo duele fuerte o dura más de una semana, que lo vea un profesional.</span>
     <span lang="en">Rolar is a strength app for BJJ that plans your lifting around your mat days. Spanish only for now. <a href="https://github.com/GERARDOBR01/rolar-app#in-english">Read more in English</a></span>
     <span>© 2026 Gerardo Barrera</span>
   </div>
 </footer>
-<script>
-document.getElementById('compartir').addEventListener('click', async (e) => {
-  const boton = e.currentTarget;
-  const datos = { title: 'Rolar', text: 'Una app de gym que sabe cuándo ruedas.', url: 'https://gerardobr01.github.io/rolar/' };
-  try {
-    if (navigator.share) return await navigator.share(datos);
-    await navigator.clipboard.writeText(datos.url);
-    boton.textContent = 'Enlace copiado';
-  } catch (err) {
-    if (err.name !== 'AbortError') boton.textContent = 'gerardobr01.github.io/rolar';
-  }
-});
-</script>
+<script src="pagina.js"></script>
 </body>
 </html>
